@@ -1,0 +1,31 @@
+.pagination {
+  text-align: center;
+  margin: 1rem 0;
+}
+
+.pagination button {
+  padding: 0.5rem 1rem;
+  margin: 0 0.3rem;
+  border: none;
+  background: #2196f3;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.pagination button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  margin: 0 1rem;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .pagination button {
+    padding: 0.4rem 0.6rem;
+    margin: 0 0.2rem;
+  }
+}
